@@ -1,0 +1,154 @@
+20:37:45.909 INFO    time_client.c2: round 0 ok: rtt=5.151 ms offset=+700.881 ms applied=+700.881 ms
+20:37:46.166 INFO    time_client.c2: round 1 ok: rtt=6.157 ms offset=+699.489 ms applied=+700.881 ms
+20:37:46.437 INFO    time_client.c2: round 2 ok: rtt=11.312 ms offset=+702.761 ms applied=+700.881 ms
+20:37:46.684 INFO    time_client.c2: round 3 ok: rtt=5.884 ms offset=+699.811 ms applied=+700.881 ms
+20:37:46.932 INFO    time_client.c2: round 4 ok: rtt=3.413 ms offset=+699.636 ms applied=+699.636 ms
+20:37:47.186 INFO    time_client.c2: round 5 ok: rtt=4.886 ms offset=+700.767 ms applied=+699.636 ms
+20:37:47.434 INFO    time_client.c2: round 6 ok: rtt=3.331 ms offset=+699.837 ms applied=+699.837 ms
+20:37:47.699 INFO    time_client.c2: round 7 ok: rtt=5.385 ms offset=+701.043 ms applied=+699.837 ms
+20:37:47.949 INFO    time_client.c2: round 8 ok: rtt=5.399 ms offset=+701.343 ms applied=+699.837 ms
+20:37:48.198 INFO    time_client.c2: round 9 ok: rtt=4.122 ms offset=+700.197 ms applied=+699.837 ms
+20:37:48.475 INFO    time_client.c2: round 10 ok: rtt=7.067 ms offset=+699.613 ms applied=+699.837 ms
+20:37:48.756 INFO    time_client.c2: round 11 ok: rtt=15.697 ms offset=+696.438 ms applied=+699.837 ms
+20:37:49.019 INFO    time_client.c2: round 12 ok: rtt=20.897 ms offset=+697.431 ms applied=+699.837 ms
+20:37:49.262 INFO    time_client.c2: round 13 ok: rtt=9.223 ms offset=+703.302 ms applied=+699.837 ms
+20:37:49.516 INFO    time_client.c2: round 14 ok: rtt=12.458 ms offset=+704.494 ms applied=+700.197 ms
+20:37:49.773 INFO    time_client.c2: round 15 ok: rtt=17.654 ms offset=+700.615 ms applied=+700.197 ms
+20:37:50.041 INFO    time_client.c2: round 16 ok: rtt=32.625 ms offset=+713.504 ms applied=+700.197 ms
+20:37:50.265 INFO    time_client.c2: round 17 ok: rtt=4.865 ms offset=+700.390 ms applied=+700.390 ms
+20:37:50.521 INFO    time_client.c2: round 18 ok: rtt=7.288 ms offset=+699.622 ms applied=+700.390 ms
+20:37:50.793 INFO    time_client.c2: round 19 ok: rtt=19.288 ms offset=+707.866 ms applied=+700.390 ms
+20:37:51.045 INFO    time_client.c2: round 20 ok: rtt=6.862 ms offset=+699.898 ms applied=+700.390 ms
+20:37:51.298 INFO    time_client.c2: round 21 ok: rtt=3.444 ms offset=+700.240 ms applied=+700.240 ms
+20:37:51.570 INFO    time_client.c2: round 22 ok: rtt=9.441 ms offset=+702.843 ms applied=+700.240 ms
+20:37:51.846 INFO    time_client.c2: round 23 ok: rtt=27.118 ms offset=+690.671 ms applied=+700.240 ms
+20:37:52.077 INFO    time_client.c2: round 24 ok: rtt=4.403 ms offset=+700.354 ms applied=+700.240 ms
+20:37:52.339 INFO    time_client.c2: round 25 ok: rtt=5.272 ms offset=+699.723 ms applied=+700.240 ms
+20:37:52.617 INFO    time_client.c2: round 26 ok: rtt=5.653 ms offset=+701.703 ms applied=+700.240 ms
+20:37:52.966 INFO    time_client.c2: round 27 ok: rtt=71.390 ms offset=+733.424 ms applied=+700.240 ms
+20:37:53.157 INFO    time_client.c2: round 28 ok: rtt=11.351 ms offset=+696.785 ms applied=+700.240 ms
+20:37:53.401 INFO    time_client.c2: round 29 ok: rtt=3.920 ms offset=+700.027 ms applied=+700.027 ms
+20:37:53.662 INFO    time_client.c2: round 30 ok: rtt=13.751 ms offset=+700.925 ms applied=+700.027 ms
+20:37:53.915 INFO    time_client.c2: round 31 ok: rtt=6.109 ms offset=+700.562 ms applied=+700.027 ms
+20:37:54.165 INFO    time_client.c2: round 32 ok: rtt=3.992 ms offset=+700.039 ms applied=+700.027 ms
+20:37:54.414 INFO    time_client.c2: round 33 ok: rtt=4.158 ms offset=+700.211 ms applied=+700.027 ms
+20:37:54.666 INFO    time_client.c2: round 34 ok: rtt=4.819 ms offset=+700.288 ms applied=+700.027 ms
+20:37:54.920 INFO    time_client.c2: round 35 ok: rtt=6.428 ms offset=+700.146 ms applied=+700.027 ms
+20:37:55.168 INFO    time_client.c2: round 36 ok: rtt=3.723 ms offset=+699.937 ms applied=+699.937 ms
+20:37:55.421 INFO    time_client.c2: round 37 ok: rtt=7.214 ms offset=+699.424 ms applied=+699.937 ms
+20:37:55.672 INFO    time_client.c2: round 38 ok: rtt=6.273 ms offset=+699.850 ms applied=+699.937 ms
+20:37:55.921 INFO    time_client.c2: round 39 ok: rtt=5.200 ms offset=+701.040 ms applied=+699.937 ms
+20:37:56.844 INFO    time_client.c2: round 40 ok: rtt=676.394 ms offset=+1036.100 ms applied=+699.937 ms
+20:37:57.847 WARNING time_client.c2: round 41 attempt 0 failed (timeout)
+20:37:58.852 WARNING time_client.c2: round 41 attempt 1 failed (timeout)
+20:37:58.991 INFO    time_client.c2: ignoring stale/duplicate/foreign response req_id=1761913536 (want 1761913538)
+20:37:59.733 INFO    time_client.c2: ignoring stale/duplicate/foreign response req_id=1761913537 (want 1761913538)
+20:37:59.855 WARNING time_client.c2: round 41 attempt 2 failed (timeout)
+20:38:00.856 WARNING time_client.c2: round 42 attempt 0 failed (timeout)
+20:38:01.878 WARNING time_client.c2: round 42 attempt 1 failed (timeout)
+20:38:02.885 WARNING time_client.c2: round 42 attempt 2 failed (timeout)
+20:38:02.961 INFO    time_client.c2: ignoring stale/duplicate/foreign response req_id=1761913539 (want 1761913542)
+20:38:03.902 WARNING time_client.c2: round 43 attempt 0 failed (timeout)
+20:38:04.124 INFO    time_client.c2: ignoring stale/duplicate/foreign response req_id=1761913540 (want 1761913543)
+20:38:04.924 WARNING time_client.c2: round 43 attempt 1 failed (timeout)
+20:38:05.244 INFO    time_client.c2: ignoring stale/duplicate/foreign response req_id=1761913542 (want 1761913544)
+20:38:05.584 INFO    time_client.c2: ignoring stale/duplicate/foreign response req_id=1761913543 (want 1761913544)
+20:38:05.925 WARNING time_client.c2: round 43 attempt 2 failed (timeout)
+20:38:05.929 INFO    time_client.c2: round 44 ok: rtt=3.534 ms offset=+699.668 ms applied=+699.668 ms
+20:38:06.186 INFO    time_client.c2: round 45 ok: rtt=7.669 ms offset=+700.339 ms applied=+699.668 ms
+20:38:06.429 INFO    time_client.c2: ignoring stale/duplicate/foreign response req_id=1761913544 (want 1761913547)
+20:38:06.433 INFO    time_client.c2: round 46 ok: rtt=3.411 ms offset=+700.205 ms applied=+700.205 ms
+20:38:06.684 INFO    time_client.c2: round 47 ok: rtt=4.263 ms offset=+700.692 ms applied=+700.205 ms
+20:38:06.937 INFO    time_client.c2: round 48 ok: rtt=6.777 ms offset=+701.005 ms applied=+700.205 ms
+20:38:07.185 INFO    time_client.c2: round 49 ok: rtt=3.805 ms offset=+700.388 ms applied=+700.205 ms
+20:38:07.503 INFO    time_client.c2: round 50 ok: rtt=7.120 ms offset=+701.766 ms applied=+700.205 ms
+20:38:07.752 INFO    time_client.c2: round 51 ok: rtt=5.457 ms offset=+700.615 ms applied=+700.205 ms
+20:38:08.001 INFO    time_client.c2: round 52 ok: rtt=4.070 ms offset=+699.611 ms applied=+700.205 ms
+20:38:08.253 INFO    time_client.c2: round 53 ok: rtt=3.412 ms offset=+699.700 ms applied=+700.205 ms
+20:38:08.583 INFO    time_client.c2: round 54 ok: rtt=5.912 ms offset=+701.676 ms applied=+699.700 ms
+20:38:08.832 INFO    time_client.c2: round 55 ok: rtt=2.585 ms offset=+700.128 ms applied=+700.128 ms
+20:38:09.083 INFO    time_client.c2: round 56 ok: rtt=3.384 ms offset=+699.985 ms applied=+700.128 ms
+20:38:09.337 INFO    time_client.c2: round 57 ok: rtt=6.319 ms offset=+699.088 ms applied=+700.128 ms
+20:38:09.585 INFO    time_client.c2: round 58 ok: rtt=4.381 ms offset=+700.039 ms applied=+700.128 ms
+20:38:09.859 INFO    time_client.c2: round 59 ok: rtt=25.259 ms offset=+689.431 ms applied=+700.128 ms
+20:38:10.088 INFO    time_client.c2: round 60 ok: rtt=4.211 ms offset=+700.548 ms applied=+700.128 ms
+20:38:10.338 INFO    time_client.c2: round 61 ok: rtt=3.794 ms offset=+699.954 ms applied=+700.128 ms
+20:38:10.588 INFO    time_client.c2: round 62 ok: rtt=3.400 ms offset=+699.959 ms applied=+700.128 ms
+20:38:10.839 INFO    time_client.c2: round 63 ok: rtt=3.759 ms offset=+700.061 ms applied=+699.985 ms
+20:38:11.103 INFO    time_client.c2: round 64 ok: rtt=2.766 ms offset=+700.117 ms applied=+700.117 ms
+20:38:11.357 INFO    time_client.c2: round 65 ok: rtt=4.249 ms offset=+699.833 ms applied=+700.117 ms
+20:38:11.946 INFO    time_client.c2: round 66 ok: rtt=342.527 ms offset=+865.153 ms applied=+700.117 ms
+20:38:11.956 INFO    time_client.c2: round 67 ok: rtt=8.263 ms offset=+702.195 ms applied=+700.117 ms
+20:38:12.205 INFO    time_client.c2: round 68 ok: rtt=6.267 ms offset=+700.976 ms applied=+700.117 ms
+20:38:12.479 INFO    time_client.c2: round 69 ok: rtt=11.113 ms offset=+703.726 ms applied=+700.117 ms
+20:38:12.755 INFO    time_client.c2: round 70 ok: rtt=23.306 ms offset=+706.898 ms applied=+700.117 ms
+20:38:13.000 INFO    time_client.c2: round 71 ok: rtt=20.478 ms offset=+693.972 ms applied=+700.117 ms
+20:38:13.238 INFO    time_client.c2: round 72 ok: rtt=7.387 ms offset=+702.213 ms applied=+699.833 ms
+20:38:13.489 INFO    time_client.c2: round 73 ok: rtt=6.453 ms offset=+701.999 ms applied=+700.976 ms
+20:38:13.738 INFO    time_client.c2: round 74 ok: rtt=4.050 ms offset=+699.854 ms applied=+699.854 ms
+20:38:14.033 INFO    time_client.c2: round 75 ok: rtt=13.275 ms offset=+701.629 ms applied=+699.854 ms
+20:38:14.290 INFO    time_client.c2: round 76 ok: rtt=6.698 ms offset=+699.305 ms applied=+699.854 ms
+20:38:14.538 INFO    time_client.c2: round 77 ok: rtt=3.708 ms offset=+699.707 ms applied=+699.707 ms
+20:38:14.788 INFO    time_client.c2: round 78 ok: rtt=4.032 ms offset=+700.448 ms applied=+699.707 ms
+20:38:15.044 INFO    time_client.c2: round 79 ok: rtt=6.536 ms offset=+698.917 ms applied=+699.707 ms
+20:38:15.292 INFO    time_client.c2: round 80 ok: rtt=3.518 ms offset=+700.054 ms applied=+700.054 ms
+20:38:15.548 INFO    time_client.c2: round 81 ok: rtt=4.593 ms offset=+700.654 ms applied=+700.054 ms
+20:38:15.797 INFO    time_client.c2: round 82 ok: rtt=3.644 ms offset=+700.506 ms applied=+700.054 ms
+20:38:16.047 INFO    time_client.c2: round 83 ok: rtt=2.857 ms offset=+700.217 ms applied=+700.217 ms
+20:38:16.356 INFO    time_client.c2: round 84 ok: rtt=4.393 ms offset=+699.661 ms applied=+700.217 ms
+20:38:16.615 INFO    time_client.c2: round 85 ok: rtt=3.540 ms offset=+699.975 ms applied=+700.217 ms
+20:38:16.888 INFO    time_client.c2: round 86 ok: rtt=3.057 ms offset=+699.819 ms applied=+700.217 ms
+20:38:17.138 INFO    time_client.c2: round 87 ok: rtt=3.581 ms offset=+700.530 ms applied=+700.217 ms
+20:38:17.388 INFO    time_client.c2: round 88 ok: rtt=3.148 ms offset=+700.377 ms applied=+700.217 ms
+20:38:17.639 INFO    time_client.c2: round 89 ok: rtt=3.458 ms offset=+700.395 ms applied=+700.217 ms
+20:38:17.920 INFO    time_client.c2: round 90 ok: rtt=33.237 ms offset=+685.214 ms applied=+700.217 ms
+20:38:18.140 INFO    time_client.c2: round 91 ok: rtt=3.151 ms offset=+700.441 ms applied=+699.819 ms
+20:38:18.396 INFO    time_client.c2: round 92 ok: rtt=5.723 ms offset=+699.647 ms applied=+699.819 ms
+20:38:18.643 INFO    time_client.c2: round 93 ok: rtt=3.894 ms offset=+699.629 ms applied=+699.819 ms
+20:38:18.913 INFO    time_client.c2: round 94 ok: rtt=4.762 ms offset=+700.443 ms applied=+700.377 ms
+20:38:19.162 INFO    time_client.c2: round 95 ok: rtt=3.634 ms offset=+700.302 ms applied=+700.377 ms
+20:38:19.423 INFO    time_client.c2: round 96 ok: rtt=2.957 ms offset=+699.742 ms applied=+699.742 ms
+20:38:19.718 INFO    time_client.c2: round 97 ok: rtt=4.207 ms offset=+700.572 ms applied=+699.742 ms
+20:38:19.993 INFO    time_client.c2: round 98 ok: rtt=17.295 ms offset=+705.841 ms applied=+699.742 ms
+20:38:20.229 INFO    time_client.c2: round 99 ok: rtt=3.216 ms offset=+700.411 ms applied=+699.742 ms
+20:38:20.480 INFO    time_client.c2: round 100 ok: rtt=4.517 ms offset=+700.408 ms applied=+699.742 ms
+20:38:20.752 INFO    time_client.c2: round 101 ok: rtt=7.823 ms offset=+702.295 ms applied=+699.742 ms
+20:38:21.002 INFO    time_client.c2: round 102 ok: rtt=3.856 ms offset=+700.365 ms applied=+699.742 ms
+20:38:21.267 INFO    time_client.c2: round 103 ok: rtt=3.517 ms offset=+699.629 ms applied=+699.742 ms
+20:38:21.528 INFO    time_client.c2: round 104 ok: rtt=3.886 ms offset=+700.680 ms applied=+700.411 ms
+20:38:21.774 INFO    time_client.c2: round 105 ok: rtt=4.527 ms offset=+699.795 ms applied=+700.411 ms
+20:38:22.024 INFO    time_client.c2: round 106 ok: rtt=2.677 ms offset=+699.915 ms applied=+699.915 ms
+20:38:22.279 INFO    time_client.c2: round 107 ok: rtt=6.273 ms offset=+699.534 ms applied=+699.915 ms
+20:38:22.527 INFO    time_client.c2: round 108 ok: rtt=4.893 ms offset=+699.804 ms applied=+699.915 ms
+20:38:22.777 INFO    time_client.c2: round 109 ok: rtt=3.356 ms offset=+699.938 ms applied=+699.915 ms
+20:38:23.057 INFO    time_client.c2: round 110 ok: rtt=31.545 ms offset=+700.314 ms applied=+699.915 ms
+20:38:23.292 INFO    time_client.c2: round 111 ok: rtt=14.711 ms offset=+703.939 ms applied=+699.915 ms
+20:38:23.543 INFO    time_client.c2: round 112 ok: rtt=5.263 ms offset=+700.403 ms applied=+699.915 ms
+20:38:23.797 INFO    time_client.c2: round 113 ok: rtt=6.861 ms offset=+701.915 ms applied=+699.915 ms
+20:38:24.046 INFO    time_client.c2: round 114 ok: rtt=4.509 ms offset=+700.100 ms applied=+699.938 ms
+20:38:24.311 INFO    time_client.c2: round 115 ok: rtt=16.314 ms offset=+700.731 ms applied=+699.938 ms
+20:38:24.551 INFO    time_client.c2: round 116 ok: rtt=5.878 ms offset=+701.137 ms applied=+699.938 ms
+20:38:24.814 INFO    time_client.c2: round 117 ok: rtt=3.644 ms offset=+699.530 ms applied=+699.530 ms
+20:38:25.066 INFO    time_client.c2: round 118 ok: rtt=3.151 ms offset=+699.762 ms applied=+699.762 ms
+20:38:25.317 INFO    time_client.c2: round 119 ok: rtt=3.401 ms offset=+699.909 ms applied=+699.762 ms
+20:38:25.580 INFO    time_client.c2: round 120 ok: rtt=5.060 ms offset=+700.172 ms applied=+699.762 ms
+20:38:25.827 INFO    time_client.c2: round 121 ok: rtt=3.812 ms offset=+700.387 ms applied=+699.762 ms
+20:38:26.082 INFO    time_client.c2: round 122 ok: rtt=5.901 ms offset=+700.842 ms applied=+699.762 ms
+20:38:26.342 INFO    time_client.c2: round 123 ok: rtt=5.033 ms offset=+700.524 ms applied=+699.762 ms
+20:38:26.596 INFO    time_client.c2: round 124 ok: rtt=11.925 ms offset=+704.722 ms applied=+699.762 ms
+20:38:26.843 INFO    time_client.c2: round 125 ok: rtt=2.523 ms offset=+699.955 ms applied=+699.955 ms
+20:38:27.095 INFO    time_client.c2: round 126 ok: rtt=3.475 ms offset=+699.524 ms applied=+699.955 ms
+20:38:27.348 INFO    time_client.c2: round 127 ok: rtt=4.257 ms offset=+700.020 ms applied=+699.955 ms
+20:38:27.622 INFO    time_client.c2: round 128 ok: rtt=22.972 ms offset=+694.413 ms applied=+699.955 ms
+20:38:27.855 INFO    time_client.c2: round 129 ok: rtt=5.596 ms offset=+699.325 ms applied=+699.955 ms
+20:38:28.110 INFO    time_client.c2: round 130 ok: rtt=7.083 ms offset=+701.397 ms applied=+699.955 ms
+20:38:28.372 INFO    time_client.c2: round 131 ok: rtt=3.549 ms offset=+699.995 ms applied=+699.955 ms
+20:38:28.621 INFO    time_client.c2: round 132 ok: rtt=3.653 ms offset=+699.529 ms applied=+699.955 ms
+20:38:28.872 INFO    time_client.c2: round 133 ok: rtt=4.336 ms offset=+699.900 ms applied=+699.524 ms
+20:38:29.122 INFO    time_client.c2: round 134 ok: rtt=3.627 ms offset=+699.947 ms applied=+699.995 ms
+20:38:29.381 INFO    time_client.c2: round 135 ok: rtt=11.140 ms offset=+700.491 ms applied=+699.995 ms
+20:38:29.635 INFO    time_client.c2: round 136 ok: rtt=5.328 ms offset=+699.494 ms applied=+699.995 ms
+20:38:29.890 INFO    time_client.c2: round 137 ok: rtt=8.762 ms offset=+697.437 ms applied=+699.995 ms
+20:38:30.166 INFO    time_client.c2: round 138 ok: rtt=3.617 ms offset=+700.407 ms applied=+699.995 ms
+20:38:30.432 INFO    time_client.c2: round 139 ok: rtt=18.972 ms offset=+706.039 ms applied=+700.407 ms
+20:38:30.674 INFO    time_client.c2: round 140 ok: rtt=6.877 ms offset=+701.972 ms applied=+700.407 ms

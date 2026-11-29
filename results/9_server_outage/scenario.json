@@ -1,0 +1,14 @@
+{
+  "name": "9_server_outage",
+  "description": "Server killed for a few seconds, then restarted",
+  "policy": "none",
+  "extra": {
+    "duration_s": 30,
+    "begin_s": 10,
+    "end_s": 16
+  },
+  "server_reference_offset_ms": 1500,
+  "client_interval_s": 0.25,
+  "link_bandwidth_mbps": 10,
+  "base_delay_ms": 1
+}

@@ -1,0 +1,16 @@
+{
+  "name": "4_artificial_delay",
+  "description": "Extra delay injected on c1 (asymmetric), then removed",
+  "policy": "none",
+  "extra": {
+    "duration_s": 30,
+    "begin_s": 10,
+    "end_s": 20,
+    "added_delay_ms": 40,
+    "jitter_ms": 5
+  },
+  "server_reference_offset_ms": 1500,
+  "client_interval_s": 0.25,
+  "link_bandwidth_mbps": 10,
+  "base_delay_ms": 1
+}

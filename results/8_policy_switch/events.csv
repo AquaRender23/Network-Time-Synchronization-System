@@ -1,0 +1,6 @@
+ts_epoch,label
+1794775065.829658,clients_start
+1794775075.831543,event_begin congestion (priority OFF)
+1794775086.037674,policy_change none->priority
+1794775100.888775,event_end congestion stopped
+1794775110.954862,clients_end

@@ -1,0 +1,5 @@
+ts_epoch,label
+1794774904.078932,clients_start
+1794774914.092895,event_begin delay +40ms on c1
+1794774924.089200,event_end delay removed
+1794774934.386844,clients_end

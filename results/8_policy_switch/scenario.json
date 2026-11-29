@@ -1,0 +1,16 @@
+{
+  "name": "8_policy_switch",
+  "description": "Congestion starts with priority off; policy switched on mid-run",
+  "policy": "none",
+  "extra": {
+    "duration_s": 45,
+    "begin_s": 10,
+    "end_s": 35,
+    "switch_s": 20,
+    "background_rate_mbps": 20
+  },
+  "server_reference_offset_ms": 1500,
+  "client_interval_s": 0.25,
+  "link_bandwidth_mbps": 10,
+  "base_delay_ms": 1
+}
