@@ -1,0 +1,19 @@
+ts_epoch,from_mode,to_mode,requested,reason,sync_pkts,sync_bytes,bg_pkts,bg_bytes,max_port_util
+1793643050.962631,none,priority,priority,manual request,0,0,0,0,0.0
+1793676866.6584537,none,priority,priority,manual request,0,0,0,0,0.0
+1793679782.3882816,none,priority,priority,manual request,0,0,0,0,0.0
+1793680851.5233693,priority,none,none,manual request,60,9670,0,0,0.0
+1793680861.6939685,none,priority,priority,manual request,60,9670,0,0,0.0
+1793680872.9974103,priority,none,auto,auto: max port utilisation 0.00,60,9670,0,0,0.0
+1793681069.9996953,none,priority,auto,auto: max port utilisation 0.77,60,9670,6974,8661708,0.769
+1793681081.098911,priority,none,auto,auto: max port utilisation 0.00,60,9670,18934,23516028,0.0
+1794774413.2492378,none,priority,priority,manual request,60,9670,0,0,0.0
+1794774421.9891293,priority,none,auto,auto: max port utilisation 0.00,60,9670,0,0,0.0
+1794774524.6607406,none,priority,priority,manual request,60,9670,0,0,0.0
+1794774848.793372,priority,none,none,manual request,0,0,0,0,0.002
+1794774977.396945,none,priority,priority,manual request,2112,325433,29308,36400536,0.001
+1794775023.266619,priority,none,auto,auto: max port utilisation 0.00,3056,470343,60349,74953458,0.001
+1794775035.3284276,none,priority,auto,auto: max port utilisation 0.73,3299,507648,65150,80916300,0.728
+1794775052.7011745,priority,none,auto,auto: max port utilisation 0.00,3669,564567,91454,113585868,0.001
+1794775085.8760896,none,priority,priority,manual request,4196,645492,109457,135945594,0.608
+1794775111.1762838,priority,none,none,manual request,4779,735693,143444,178157448,0.001

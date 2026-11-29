@@ -1,0 +1,15 @@
+{
+  "name": "6_congestion_priority",
+  "description": "Same congestion, SDN priority ENABLED",
+  "policy": "priority",
+  "extra": {
+    "duration_s": 40,
+    "begin_s": 10,
+    "end_s": 25,
+    "background_rate_mbps": 20
+  },
+  "server_reference_offset_ms": 1500,
+  "client_interval_s": 0.25,
+  "link_bandwidth_mbps": 10,
+  "base_delay_ms": 1
+}

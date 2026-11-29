@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.venv-sdn/
+*.out
+results/live/
+results/controller/flow_stats.csv
+results/controller/policy.json
+results/controller/policy_state.json

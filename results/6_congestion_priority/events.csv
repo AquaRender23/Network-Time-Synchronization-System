@@ -1,0 +1,5 @@
+ts_epoch,label
+1794774979.747731,clients_start
+1794774989.734795,event_begin congestion 20 Mbps offered
+1794775004.741935,event_end congestion stopped
+1794775020.024533,clients_end

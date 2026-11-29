@@ -1,0 +1,171 @@
+===== scenario start, policy=none  (epoch 1794774936.792) =====
+--- ovs-ofctl dump-flows s1 ---
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x5a01, duration=88.004s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=42:26:0c:c0:51:d7,tp_dst=5005 actions=output:1
+ cookie=0x5a02, duration=88.004s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=42:26:0c:c0:51:d7,tp_dst=6000 actions=output:1
+ cookie=0x5a01, duration=88.004s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:64,tp_dst=5005 actions=output:5
+ cookie=0x5a02, duration=88.004s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=00:00:00:00:00:64,tp_dst=6000 actions=output:5
+ cookie=0x5a01, duration=88.004s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:0b,tp_dst=5005 actions=output:2
+ cookie=0x5a02, duration=88.004s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=00:00:00:00:00:0b,tp_dst=6000 actions=output:2
+ cookie=0x5a01, duration=88.004s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:0c,tp_dst=5005 actions=output:3
+ cookie=0x5a02, duration=88.004s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=00:00:00:00:00:0c,tp_dst=6000 actions=output:3
+ cookie=0x5a01, duration=88.004s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:0d,tp_dst=5005 actions=output:4
+ cookie=0x5a02, duration=88.004s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=00:00:00:00:00:0d,tp_dst=6000 actions=output:4
+ cookie=0x5a01, duration=88.004s, table=0, n_packets=740, n_bytes=95232, priority=100,udp,dl_dst=00:00:00:00:00:01,tp_dst=5005 actions=output:1
+ cookie=0x5a02, duration=88s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=00:00:00:00:00:01,tp_dst=6000 actions=output:1
+ cookie=0x5a01, duration=88.004s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=42:26:0c:c0:51:d7,tp_src=5005 actions=output:1
+ cookie=0x5a01, duration=88.004s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:64,tp_src=5005 actions=output:5
+ cookie=0x5a01, duration=88.004s, table=0, n_packets=283, n_bytes=50880, priority=100,udp,dl_dst=00:00:00:00:00:0b,tp_src=5005 actions=output:2
+ cookie=0x5a01, duration=88.004s, table=0, n_packets=229, n_bytes=41162, priority=100,udp,dl_dst=00:00:00:00:00:0c,tp_src=5005 actions=output:3
+ cookie=0x5a01, duration=88.004s, table=0, n_packets=228, n_bytes=40930, priority=100,udp,dl_dst=00:00:00:00:00:0d,tp_src=5005 actions=output:4
+ cookie=0x5a01, duration=88s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:01,tp_src=5005 actions=output:1
+ cookie=0x0, duration=89.896s, table=0, n_packets=139, n_bytes=9594, priority=0 actions=CONTROLLER:65535
+
+--- ovs-ofctl dump-ports s1 ---
+OFPST_PORT reply (OF1.3) (xid=0x2): 6 ports
+  port LOCAL: rx pkts=0, bytes=0, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=0, bytes=0, drop=0, errs=0, coll=0
+           duration=89.918s
+  port  4: rx pkts=257, bytes=31432, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=313, bytes=48267, drop=0, errs=0, coll=0
+           duration=89.935s
+  port  1: rx pkts=776, bytes=135396, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=829, bytes=102577, drop=0, errs=0, coll=0
+           duration=89.935s
+  port  5: rx pkts=27, bytes=2046, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=80, bytes=6967, drop=0, errs=0, coll=0
+           duration=89.938s
+  port  2: rx pkts=314, bytes=38661, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=368, bytes=58125, drop=0, errs=0, coll=0
+           duration=89.936s
+  port  3: rx pkts=260, bytes=31745, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=314, bytes=48431, drop=0, errs=0, coll=0
+           duration=89.933s
+
+--- ovs-ofctl queue-stats s1 ---
+OFPST_QUEUE reply (OF1.3) (xid=0x2): 10 queues
+  port 4 queue 0: bytes=47739, pkts=307, errors=0, duration=1003014826.3832967296s
+  port 4 queue 1: bytes=0, pkts=0, errors=0, duration=1003014826.3832967296s
+  port 1 queue 0: bytes=102311, pkts=826, errors=0, duration=1003014826.3832967296s
+  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=1003014826.3832967296s
+  port 5 queue 0: bytes=6525, pkts=75, errors=0, duration=1003014826.3832967296s
+  port 5 queue 1: bytes=0, pkts=0, errors=0, duration=1003014826.3832967296s
+  port 2 queue 0: bytes=57859, pkts=365, errors=0, duration=1003014826.3832967296s
+  port 2 queue 1: bytes=0, pkts=0, errors=0, duration=1003014826.3832967296s
+  port 3 queue 0: bytes=48075, pkts=310, errors=0, duration=1003014826.3832967296s
+  port 3 queue 1: bytes=0, pkts=0, errors=0, duration=1003014826.3832967296s
+
+===== during congestion  (epoch 1794774951.813) =====
+--- ovs-ofctl dump-flows s1 ---
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x5a01, duration=103.027s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=42:26:0c:c0:51:d7,tp_dst=5005 actions=output:1
+ cookie=0x5a02, duration=103.027s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=42:26:0c:c0:51:d7,tp_dst=6000 actions=output:1
+ cookie=0x5a01, duration=103.027s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:64,tp_dst=5005 actions=output:5
+ cookie=0x5a02, duration=103.027s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=00:00:00:00:00:64,tp_dst=6000 actions=output:5
+ cookie=0x5a01, duration=103.027s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:0b,tp_dst=5005 actions=output:2
+ cookie=0x5a02, duration=103.027s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=00:00:00:00:00:0b,tp_dst=6000 actions=output:2
+ cookie=0x5a01, duration=103.027s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:0c,tp_dst=5005 actions=output:3
+ cookie=0x5a02, duration=103.027s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=00:00:00:00:00:0c,tp_dst=6000 actions=output:3
+ cookie=0x5a01, duration=103.027s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:0d,tp_dst=5005 actions=output:4
+ cookie=0x5a02, duration=103.027s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=00:00:00:00:00:0d,tp_dst=6000 actions=output:4
+ cookie=0x5a01, duration=103.027s, table=0, n_packets=876, n_bytes=112731, priority=100,udp,dl_dst=00:00:00:00:00:01,tp_dst=5005 actions=output:1
+ cookie=0x5a02, duration=103.023s, table=0, n_packets=9866, n_bytes=12253572, priority=90,udp,dl_dst=00:00:00:00:00:01,tp_dst=6000 actions=output:1
+ cookie=0x5a01, duration=103.027s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=42:26:0c:c0:51:d7,tp_src=5005 actions=output:1
+ cookie=0x5a01, duration=103.027s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:64,tp_src=5005 actions=output:5
+ cookie=0x5a01, duration=103.027s, table=0, n_packets=326, n_bytes=58620, priority=100,udp,dl_dst=00:00:00:00:00:0b,tp_src=5005 actions=output:2
+ cookie=0x5a01, duration=103.027s, table=0, n_packets=270, n_bytes=48542, priority=100,udp,dl_dst=00:00:00:00:00:0c,tp_src=5005 actions=output:3
+ cookie=0x5a01, duration=103.027s, table=0, n_packets=271, n_bytes=48627, priority=100,udp,dl_dst=00:00:00:00:00:0d,tp_src=5005 actions=output:4
+ cookie=0x5a01, duration=103.023s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:01,tp_src=5005 actions=output:1
+ cookie=0x0, duration=104.919s, table=0, n_packets=151, n_bytes=10098, priority=0 actions=CONTROLLER:65535
+
+--- ovs-ofctl dump-ports s1 ---
+OFPST_PORT reply (OF1.3) (xid=0x2): 6 ports
+  port LOCAL: rx pkts=0, bytes=0, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=0, bytes=0, drop=0, errs=0, coll=0
+           duration=104.942s
+  port  4: rx pkts=305, bytes=37318, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=359, bytes=56090, drop=0, errs=0, coll=0
+           duration=104.959s
+  port  1: rx pkts=909, bytes=158465, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=2976, bytes=2626557, drop=0, errs=0, coll=0
+           duration=104.959s
+  port  5: rx pkts=9924, bytes=12294120, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=80, bytes=6967, drop=0, errs=0, coll=0
+           duration=104.962s
+  port  2: rx pkts=361, bytes=44637, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=412, bytes=65907, drop=0, errs=0, coll=0
+           duration=104.960s
+  port  3: rx pkts=307, bytes=37634, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=357, bytes=55895, drop=0, errs=0, coll=0
+           duration=104.957s
+
+--- ovs-ofctl queue-stats s1 ---
+OFPST_QUEUE reply (OF1.3) (xid=0x2): 10 queues
+  port 4 queue 0: bytes=55562, pkts=353, errors=0, duration=1003014841.3856967296s
+  port 4 queue 1: bytes=0, pkts=0, errors=0, duration=1003014841.3856967296s
+  port 1 queue 0: bytes=2634985, pkts=2980, errors=6903, duration=1003014841.3856967296s
+  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=1003014841.3856967296s
+  port 5 queue 0: bytes=6525, pkts=75, errors=0, duration=1003014841.3856967296s
+  port 5 queue 1: bytes=0, pkts=0, errors=0, duration=1003014841.3856967296s
+  port 2 queue 0: bytes=65641, pkts=409, errors=0, duration=1003014841.3856967296s
+  port 2 queue 1: bytes=0, pkts=0, errors=0, duration=1003014841.3856967296s
+  port 3 queue 0: bytes=55539, pkts=353, errors=0, duration=1003014841.3856967296s
+  port 3 queue 1: bytes=0, pkts=0, errors=0, duration=1003014841.3856967296s
+
+===== scenario end  (epoch 1794774977.112) =====
+--- ovs-ofctl dump-flows s1 ---
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x5a01, duration=128.328s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=42:26:0c:c0:51:d7,tp_dst=5005 actions=output:1
+ cookie=0x5a02, duration=128.328s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=42:26:0c:c0:51:d7,tp_dst=6000 actions=output:1
+ cookie=0x5a01, duration=128.328s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:64,tp_dst=5005 actions=output:5
+ cookie=0x5a02, duration=128.328s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=00:00:00:00:00:64,tp_dst=6000 actions=output:5
+ cookie=0x5a01, duration=128.328s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:0b,tp_dst=5005 actions=output:2
+ cookie=0x5a02, duration=128.328s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=00:00:00:00:00:0b,tp_dst=6000 actions=output:2
+ cookie=0x5a01, duration=128.328s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:0c,tp_dst=5005 actions=output:3
+ cookie=0x5a02, duration=128.328s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=00:00:00:00:00:0c,tp_dst=6000 actions=output:3
+ cookie=0x5a01, duration=128.328s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:0d,tp_dst=5005 actions=output:4
+ cookie=0x5a02, duration=128.328s, table=0, n_packets=0, n_bytes=0, priority=90,udp,dl_dst=00:00:00:00:00:0d,tp_dst=6000 actions=output:4
+ cookie=0x5a01, duration=128.328s, table=0, n_packets=1066, n_bytes=137177, priority=100,udp,dl_dst=00:00:00:00:00:01,tp_dst=5005 actions=output:1
+ cookie=0x5a02, duration=128.324s, table=0, n_packets=29308, n_bytes=36400536, priority=90,udp,dl_dst=00:00:00:00:00:01,tp_dst=6000 actions=output:1
+ cookie=0x5a01, duration=128.328s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=42:26:0c:c0:51:d7,tp_src=5005 actions=output:1
+ cookie=0x5a01, duration=128.328s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:64,tp_src=5005 actions=output:5
+ cookie=0x5a01, duration=128.328s, table=0, n_packets=390, n_bytes=70140, priority=100,udp,dl_dst=00:00:00:00:00:0b,tp_src=5005 actions=output:2
+ cookie=0x5a01, duration=128.328s, table=0, n_packets=334, n_bytes=60062, priority=100,udp,dl_dst=00:00:00:00:00:0c,tp_src=5005 actions=output:3
+ cookie=0x5a01, duration=128.328s, table=0, n_packets=334, n_bytes=59904, priority=100,udp,dl_dst=00:00:00:00:00:0d,tp_src=5005 actions=output:4
+ cookie=0x5a01, duration=128.324s, table=0, n_packets=0, n_bytes=0, priority=100,udp,dl_dst=00:00:00:00:00:01,tp_src=5005 actions=output:1
+ cookie=0x0, duration=130.220s, table=0, n_packets=170, n_bytes=10896, priority=0 actions=CONTROLLER:65535
+
+--- ovs-ofctl dump-ports s1 ---
+OFPST_PORT reply (OF1.3) (xid=0x2): 6 ports
+  port LOCAL: rx pkts=0, bytes=0, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=0, bytes=0, drop=0, errs=0, coll=0
+           duration=130.243s
+  port  4: rx pkts=370, bytes=45552, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=425, bytes=67558, drop=0, errs=0, coll=0
+           duration=130.260s
+  port  1: rx pkts=1109, bytes=193160, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=8227, bytes=8917746, drop=0, errs=0, coll=0
+           duration=130.260s
+  port  5: rx pkts=29339, bytes=36402750, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=85, bytes=7270, drop=0, errs=0, coll=0
+           duration=130.263s
+  port  2: rx pkts=427, bytes=52890, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=482, bytes=77772, drop=0, errs=0, coll=0
+           duration=130.261s
+  port  3: rx pkts=372, bytes=45845, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=425, bytes=67648, drop=0, errs=0, coll=0
+           duration=130.258s
+
+--- ovs-ofctl queue-stats s1 ---
+OFPST_QUEUE reply (OF1.3) (xid=0x2): 10 queues
+  port 4 queue 0: bytes=67030, pkts=419, errors=0, duration=1003014866.4156967296s
+  port 4 queue 1: bytes=0, pkts=0, errors=0, duration=1003014866.4156967296s
+  port 1 queue 0: bytes=8917480, pkts=8224, errors=22254, duration=1003014866.4156967296s
+  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=1003014866.4156967296s
+  port 5 queue 0: bytes=6828, pkts=80, errors=0, duration=1003014866.4156967296s
+  port 5 queue 1: bytes=0, pkts=0, errors=0, duration=1003014866.4156967296s
+  port 2 queue 0: bytes=77506, pkts=479, errors=0, duration=1003014866.4156967296s
+  port 2 queue 1: bytes=0, pkts=0, errors=0, duration=1003014866.4156967296s
+  port 3 queue 0: bytes=67292, pkts=421, errors=0, duration=1003014866.4156967296s
+  port 3 queue 1: bytes=0, pkts=0, errors=0, duration=1003014866.4156967296s
+
