@@ -1,0 +1,16 @@
+{
+  "name": "3_known_offsets",
+  "description": "Three clients with large, different known clock offsets",
+  "policy": "none",
+  "extra": {
+    "client_offsets_ms": [
+      0,
+      5000,
+      -3000
+    ]
+  },
+  "server_reference_offset_ms": 1500,
+  "client_interval_s": 0.25,
+  "link_bandwidth_mbps": 10,
+  "base_delay_ms": 1
+}

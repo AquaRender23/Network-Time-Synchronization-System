@@ -1,0 +1,59 @@
+{
+  "_comment": "Single configuration source for server, clients, topology, controller and experiments. Command-line flags override these values.",
+
+  "network": {
+    "subnet_prefix": "10.0.0",
+    "server_ip": "10.0.0.1",
+    "client_ip_base": 10,
+    "bg_ip": "10.0.0.100",
+    "sync_port": 5005,
+    "background_port": 6000,
+    "link_bandwidth_mbps": 10,
+    "sync_queue_min_mbps": 2,
+    "base_delay_ms": 1,
+    "client_count": 3
+  },
+
+  "server": {
+    "bind": "0.0.0.0",
+    "reference_offset_ms": 1500,
+    "log_file": "results/server.log"
+  },
+
+  "client": {
+    "interval_s": 0.5,
+    "timeout_s": 1.0,
+    "max_retries": 2,
+    "filter_window": 8,
+    "clock_offsets_ms": [0, 800, -2500, 300, -100, 50, 20, 10]
+  },
+
+  "controller": {
+    "ip": "127.0.0.1",
+    "port": 6653,
+    "policy_file": "results/controller/policy.json",
+    "state_file": "results/controller/policy_state.json",
+    "stats_csv": "results/controller/flow_stats.csv",
+    "policy_events_csv": "results/controller/policy_events.csv",
+    "stats_interval_s": 1.0,
+    "default_policy": "none",
+    "auto": {
+      "high_utilization": 0.7,
+      "low_utilization": 0.3,
+      "hold_up_intervals": 1,
+      "hold_down_intervals": 3
+    }
+  },
+
+  "experiments": {
+    "output_dir": "results",
+    "client_interval_s": 0.25,
+    "short_duration_s": 15,
+    "delay_scenario": {"duration_s": 30, "begin_s": 10, "end_s": 20, "added_delay_ms": 40, "jitter_ms": 5},
+    "congestion_scenario": {"duration_s": 40, "begin_s": 10, "end_s": 25, "background_rate_mbps": 20},
+    "policy_switch_scenario": {"duration_s": 45, "begin_s": 10, "end_s": 35, "switch_s": 20, "background_rate_mbps": 20},
+    "outage_scenario": {"duration_s": 30, "begin_s": 10, "end_s": 16},
+    "offset_scenario_clock_offsets_ms": [0, 5000, -3000],
+    "recovery": {"rtt_factor": 2.0, "rtt_slack_ms": 2.0, "consecutive_ok": 3}
+  }
+}

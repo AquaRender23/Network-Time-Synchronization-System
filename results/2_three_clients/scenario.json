@@ -1,0 +1,10 @@
+{
+  "name": "2_three_clients",
+  "description": "Three clients synchronise simultaneously",
+  "policy": "none",
+  "extra": {},
+  "server_reference_offset_ms": 1500,
+  "client_interval_s": 0.25,
+  "link_bandwidth_mbps": 10,
+  "base_delay_ms": 1
+}
